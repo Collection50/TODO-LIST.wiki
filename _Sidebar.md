@@ -7,5 +7,6 @@
 
 ## 컨벤션 및 규칙
 
-- [컨벤션](https://github.com/Collection50/TODO-LIST/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
+
+- [커밋 컨벤션](https://github.com/Collection50/TODO-LIST/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 
