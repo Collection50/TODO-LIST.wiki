@@ -8,7 +8,7 @@
 ## 컨벤션 및 규칙
 
 <details>
-<summary>컨벤션/summary>
+<summary>컨벤션</summary>
 <div markdown="1">
 
 - [커밋 컨벤션](https://github.com/Collection50/TODO-LIST/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
