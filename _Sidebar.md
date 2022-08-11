@@ -8,13 +8,12 @@
 ## 컨벤션 및 규칙
 
 <details>
-<summary>토글 접기/펼치기</summary>
+<summary>컨벤션/summary>
 <div markdown="1">
 
-안녕
+- [커밋 컨벤션](https://github.com/Collection50/TODO-LIST/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 </div>
 </details>
 
-- [커밋 컨벤션](https://github.com/Collection50/TODO-LIST/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 
