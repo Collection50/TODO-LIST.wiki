@@ -1,4 +1,4 @@
-# TODO WIKI
+# [TODO WIKI](https://github.com/Collection50/TODO-LIST/wiki)
 
 ## [목표](https://github.com/Collection50/TODO-LIST/wiki/goal)
 
