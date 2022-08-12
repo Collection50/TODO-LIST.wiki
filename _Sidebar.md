@@ -12,7 +12,7 @@
 <div markdown="1">
 
 - [커밋 컨벤션](https://github.com/Collection50/TODO-LIST/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
-- [CSS 컨벤션]()
+- [CSS 네이밍 컨벤션](https://github.com/Collection50/TODO-LIST/wiki/CSS-%EB%84%A4%EC%9D%B4%EB%B0%8D-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [이슈 컨벤션]()
 
 </div>
