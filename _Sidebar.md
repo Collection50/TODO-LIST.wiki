@@ -12,6 +12,8 @@
 <div markdown="1">
 
 - [커밋 컨벤션](https://github.com/Collection50/TODO-LIST/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [CSS 컨벤션]()
+- [이슈 컨벤션]()
 
 </div>
 </details>
